@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f5f2">
+  <meta name="description" content="See how LEWAM handles recurring ETB billing from one-time mandate approval through renewal recovery.">
+  <meta name="robots" content="noindex,follow">
+  <title>Recurring billing, in rhythm · LEWAM</title>
+  <link rel="stylesheet" href="assets/vendor/tabler/tabler.min.css">
+  <link rel="stylesheet" href="portal-preview.css">
+</head>
+<body>
+  <div class="page-shell">
+    <aside class="sidebar" aria-label="Workspace navigation">
+      <a class="brand" href="index.html" aria-label="LEWAM home">
+        <span class="brand-mark" aria-hidden="true">ል</span>
+        <span class="brand-name">LEWAM<small>ልዋም</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-controls="primary-nav" aria-expanded="false"><span></span><span></span></button>
+      <div class="workspace-label">
+        <span class="workspace-dot" aria-hidden="true"></span>
+        <span><strong>Workspace preview</strong><small>Sandbox · sample view</small></span>
+      </div>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <a class="nav-current" href="#overview" aria-current="page"><span class="nav-mark" aria-hidden="true"></span>Overview</a>
+        <a href="#cycle"><span class="nav-mark cycle-mark" aria-hidden="true"></span>Billing cycle</a>
+        <a href="#integration"><span class="nav-mark integration-mark" aria-hidden="true"></span>Integration</a>
+        <a href="docs.html"><span class="nav-mark docs-mark" aria-hidden="true"></span>API reference</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <p>Built for recurring ETB payments.</p>
+        <a href="index.html">Open the billing simulation <span aria-hidden="true">↗</span></a>
+      </div>
+    </aside>
+
+    <main class="main-canvas" id="overview">
+      <div class="content-wrap">
+        <header class="page-heading">
+          <div>
+            <h1>One approval. Renewals in rhythm.</h1>
+            <p class="intro">A customer approves a Telebirr mandate once. LEWAM manages the monthly billing cycle and helps recover failed renewals.</p>
+          </div>
+          <div class="heading-actions">
+            <a class="btn btn-dark" href="index.html#enroll">Explore the simulation <span aria-hidden="true">↗</span></a>
+            <a class="docs-link" href="docs.html">Developer docs</a>
+          </div>
+        </header>
+
+        <p class="preview-note"><span class="note-rule" aria-hidden="true"></span><span><strong>Preview environment.</strong> The interactive demo uses synthetic data. Merchant accounts, personal API keys, and live payments are not available yet.</span></p>
+
+        <section class="cycle-section" id="cycle" aria-labelledby="cycle-title">
+          <div class="section-heading">
+            <div><h2 id="cycle-title">The recurring billing cycle</h2></div>
+            <span class="section-context">Telebirr mandate · monthly</span>
+          </div>
+          <div class="cycle-card">
+            <div class="cycle-rail" aria-label="Billing flow from customer consent to recovery">
+              <div class="cycle-step">
+                <span class="cycle-node" aria-hidden="true"></span>
+                <span class="cycle-time">Day 0</span>
+                <h3>Customer approves</h3>
+                <p>The customer authorizes recurring payments in the Telebirr SuperApp.</p>
+              </div>
+              <div class="cycle-step">
+                <span class="cycle-node" aria-hidden="true"></span>
+                <span class="cycle-time">Every 30 days</span>
+                <h3>LEWAM renews</h3>
+                <p>The scheduled debit runs and the invoice reflects its confirmed outcome.</p>
+              </div>
+              <div class="cycle-step">
+                <span class="cycle-node" aria-hidden="true"></span>
+                <span class="cycle-time">If a payment fails</span>
+                <h3>Recovery follows</h3>
+                <p>Retry after <b>1 day</b>, then <b>3 days</b>, then <b>7 days</b>. Cancel after the final attempt.</p>
+              </div>
+            </div>
+            <div class="cycle-footnote"><span class="cycle-footnote-mark" aria-hidden="true">↻</span><span>Consent is collected once; each renewal is recorded against its own billing period.</span></div>
+          </div>
+        </section>
+
+        <section class="integration-section" id="integration" aria-labelledby="integration-title">
+          <div class="section-heading">
+            <div><h2 id="integration-title">A clear path to your first test</h2></div>
+          </div>
+          <div class="integration-grid">
+            <a class="integration-item" href="index.html#enroll">
+              <span class="integration-copy"><strong>Explore the sandbox</strong><small>Walk through mandate enrollment, renewal, and recovery with synthetic data.</small></span>
+              <span class="integration-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="integration-item" href="docs.html">
+              <span class="integration-copy"><strong>Read the API guide</strong><small>Review the current sandbox contract and integration examples.</small></span>
+              <span class="integration-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="integration-item future-item">
+              <span class="integration-copy"><strong>Get a merchant workspace</strong><small>Account signup and isolated merchant API keys are not connected yet.</small></span>
+              <span class="future-state">Not available yet</span>
+            </div>
+          </div>
+        </section>
+
+        <footer class="page-footer">
+          <span>LEWAM <span class="footer-amharic">ልዋም</span></span>
+          <span>Built for Ethiopian digital commerce</span>
+        </footer>
+      </div>
+    </main>
+  </div>
+  <script src="assets/vendor/tabler/tabler.min.js" defer></script>
+  <script src="portal-preview.js" defer></script>
+</body>
+</html>
